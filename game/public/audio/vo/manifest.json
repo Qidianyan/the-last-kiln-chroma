@@ -1,0 +1,22 @@
+{
+  "schema": "ember-valley-kokoro-vo-v2",
+  "engine": "Kokoro-82M (sherpa-onnx offline CPU)",
+  "availableCues": [
+    "vo_act1_hearth",
+    "vo_act2_glaze",
+    "vo_choice1_harvest",
+    "vo_choice1_ledger",
+    "vo_act3_stoking",
+    "vo_choice2_lullaby",
+    "vo_choice2_warning",
+    "vo_act4_vitrification",
+    "vo_choice3_kintsugi",
+    "vo_choice3_unmended",
+    "vo_choice3_open_door",
+    "vo_act5_unsealing",
+    "vo_ending_gilded",
+    "vo_ending_singing",
+    "vo_ending_witness",
+    "vo_ending_open"
+  ]
+}

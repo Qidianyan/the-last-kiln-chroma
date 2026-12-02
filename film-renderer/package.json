@@ -1,0 +1,17 @@
+{
+  "name": "last-kiln-film-renderer",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible V7 cinema & dual-division trailer pipeline for The Last Kiln of Ember Valley (forward LTX-Video-0.9.5 I2V, Ken Burns oil plates, Kokoro-82M VO, 5-track -14 LUFS audio, 1920x1080 Playwright gameplay capture).",
+  "scripts": {
+    "render:vo": "python3 generate_kokoro_vo.py",
+    "render:film": "python3 render_v7_shortfilm.py",
+    "capture:gameplay": "node capture_gameplay_video.mjs",
+    "render:trailer": "python3 render_v7_bts_trailer.py",
+    "render:all": "python3 render_v7_shortfilm.py && node capture_gameplay_video.mjs && python3 render_v7_bts_trailer.py"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}
